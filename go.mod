@@ -1,6 +1,6 @@
 module github.com/blevesearch/bleve/v2
 
-go 1.18
+go 1.25.0
 
 require (
 	github.com/RoaringBitmap/roaring v0.9.4
@@ -26,7 +26,7 @@ require (
 	github.com/golang/protobuf v1.3.2
 	github.com/spf13/cobra v1.4.0
 	go.etcd.io/bbolt v1.3.5
-	golang.org/x/text v0.3.7
+	golang.org/x/text v0.39.0
 )
 
 require (
